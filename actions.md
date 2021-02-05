@@ -42,7 +42,7 @@ More information on animations can be found on the [animations wiki page](https:
 
 ### Standard Actions
 A list of actions that are used by the project can be found below:
-* default: This action is used 
+* default: This action is used before the runner has started a run.
 * ahead: This action is used when the runner is currently ahead of their current comparison. When a run has just started, or if there is no comparison for the current split, this action is used.
 * behind: This action is used when the runner is currently behind their current comparison. 
 * split_timesave: This action is used when the runner splits and the split has saved time to their current comparison. This action is immediately followed by either the ahead or behind actions depending on whether the runner is ahead of or behind their current comparison.
