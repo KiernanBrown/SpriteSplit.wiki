@@ -23,8 +23,7 @@ Each action that a character has is a property of the larger actions object. Eac
 * offsetX: This property is a number that specifies how many pixels in the x direction that the animation should be offset by. This is 0 by default and the property does not need to be used if you aren't planning on offsetting the animation.
 * offsetY: This property is a number that specifies how many pixels in the y direction that the animation should be offset by. This is 0 by default and the property does not need to be used if you aren't planning on offsetting the animation.
 
-More information on animations can be found on the [animations wiki page](https://github.com/KiernanBrown/SpriteSplit/wiki/animations).
-For example, an action that would play multiple animations can be seen below:
+When an action is used, it will play all of the animations specified in the order that they are provided in the array. For example, an action that would play multiple animations can be seen below:
 ```json
 "split_timesave": [
   {
@@ -39,6 +38,7 @@ For example, an action that would play multiple animations can be seen below:
 ]
 ```
 This action would play the hit1, hit2, and hit3 animations defined in the character's animations when the split_timesave action is used.
+More information on animations can be found on the [animations wiki page](https://github.com/KiernanBrown/SpriteSplit/wiki/animations).
 
 ### Standard Actions
 A list of actions that are used by the project can be found below:
