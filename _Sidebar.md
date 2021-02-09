@@ -1,3 +1,4 @@
 * [Home](https://github.com/KiernanBrown/SpriteSplit/wiki/Home)
-* [Characters](https://github.com/KiernanBrown/SpriteSplit/wiki/Characters)
+* [character](https://github.com/KiernanBrown/SpriteSplit/wiki/character)
+  * [animations](https://github.com/KiernanBrown/SpriteSplit/wiki/animations)
   * [actions](https://github.com/KiernanBrown/SpriteSplit/wiki/actions)
