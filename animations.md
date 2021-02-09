@@ -24,6 +24,8 @@ animations is a JSON object that contains properties for different animations th
 
 Each individual animation that a character has is a JSON object that is part of the larger animations object. These JSON objects are named to match the spritesheets for the animation which is also placed inside of the character's folder (these names are case sensitive). These spritehseet images must be png files. For the character that we've used as an example above, the character folder would contain two spritesheets: an idle.png file and a walk.png file. This JSON object name will also be the name that is used when adding this animation to a character's action (again, these names are case sensitive).
 
+
+### Animation Properties
 Each animation also has its own properties that provide information about the animation. These properties can be listed in any order, and some of these properties can be left out depending on what the animation needs. A list of supported properties can be seen below.
 * frameSize: This property has a w and h property for the width and height of a frame of the animation. Each frame of the animation should be the same size. This property is required for every animation.
 * frames: This property is the number of frames in the animation. This property is required for every animation.
@@ -46,4 +48,5 @@ Each animation also has its own properties that provide information about the an
 }
 ```
 
-Character animations can be added to a character's action so that the animations are actually played by the SpriteSplit project. More information about setting up a character's actions can be found on the [actions wiki page](https://github.com/KiernanBrown/SpriteSplit/wiki/actions).
+### Using Animations
+The SpriteSplit project animates characters by calling a character's action when certain events happen in LiveSplit (a runner splits, resets, etc.). In order for a character's animations to play, the animations must first be added to the character's actions. More information about setting up a character's actions can be found on the [actions wiki page](https://github.com/KiernanBrown/SpriteSplit/wiki/actions).
