@@ -17,11 +17,9 @@ actions is a JSON object that contains properties for different actions that are
 }
 ```
 
-Each action that a character has is a property of the larger actions object. Each action has an array of objects that are used when the action is used by the project. Each of these objects can contain the following properties:
+Each action that a character has is a property of the larger actions object. The name of this property should match the name of the action that the SpriteSplit project should call. Each action has an array of objects that are used when the action is used by the project. Each of these objects can contain the following properties:
 * animation: This property should be set to the name of the animation to be used.
-* loop: This property is a boolean that denotes if the animation should loop (true/false). This is false by default and the property does not need to be used if you are not planning on looping the animation.
-* offsetX: This property is a number that specifies how many pixels in the x direction that the animation should be offset by. This is 0 by default and the property does not need to be used if you aren't planning on offsetting the animation.
-* offsetY: This property is a number that specifies how many pixels in the y direction that the animation should be offset by. This is 0 by default and the property does not need to be used if you aren't planning on offsetting the animation.
+* loop: This property is a boolean (true or false) that denotes if the animation should loop. This is false by default and the property does not need to be used if you are not planning on looping the animation.
 
 When an action is used, it will play all of the animations specified in the order that they are provided in the array. For example, an action that would play multiple animations can be seen below:
 ```json
