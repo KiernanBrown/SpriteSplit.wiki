@@ -32,7 +32,8 @@ Each animation also has its own properties that provide information about the an
 * fps: This property is the frames per second that the animation should run at. This property is required for every animation.
 * padding: This property is a number that denotes the amount of blank space between frames of an animation in the spritesheet image. This property is set to 0 by default and does not need to be included unless your spritesheet does have space between frames.
 * interruptible: This property is a boolean (true or false) that denotes if the animation can be interrupted. This is false by default and the property does not need to be included unless you do want the animation to be interruptible. By default, a character looping an animation can only change animations when it is at the end of its current animation cycle. If interruptible is set to true, the character will instead change animations , as long as it has completed the animation cycle at least once.
-* offset: This property has an x and y property for the . The offset for x and y is set to 0 by default and this property does not need to be included unless you want to offset the animation. An example of an animation that has an offset of 11 in the x direction and 3 in the y direction can be seen below:
+* offset: This property has an x and y property for the amount of pixels that the animation should be offset by. The offset for x and y is set to 0 by default and this property does not need to be included unless you want to offset the animation. With an offset of 0, the animation is drawn centered in the x direction and at the bottom of the canvas for the y direction (excluding the canvasPadding).
+An example of an animation that has an offset of 11 in the x direction and 3 in the y direction can be seen below:
 ```json
 "gold_end": {
   "frameSize": {
