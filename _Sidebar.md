@@ -1,5 +1,6 @@
 * [Home](https://github.com/KiernanBrown/SpriteSplit/wiki/Home)
-* [character](https://github.com/KiernanBrown/SpriteSplit/wiki/character)
+* [characters](https://github.com/KiernanBrown/SpriteSplit/wiki/characters)
   * [animations](https://github.com/KiernanBrown/SpriteSplit/wiki/animations)
   * [actions](https://github.com/KiernanBrown/SpriteSplit/wiki/actions)
-* [run](https://github.com/KiernanBrown/SpriteSplit/wiki/run)
+* [runs](https://github.com/KiernanBrown/SpriteSplit/wiki/runs)
+* [config](https://github.com/KiernanBrown/SpriteSplit/wiki/config)
